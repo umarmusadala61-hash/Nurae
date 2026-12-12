@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NOOR TECH – Quotation Generator</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23163a5c'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>N</text></svg>" />
+<style>
+:root{--navy:#163a5c;--light:#eaf3fb;--line:#c5d6e6;--text:#111;--red:#c62828}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f3f6f9;color:var(--text)}
+header.top{background:var(--navy);color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header.top h1{margin:0;font-size:20px;cursor:pointer}header.top small{display:block;opacity:.8}
+nav button{background:transparent;color:#fff;border:1px solid #ffffff66;margin-left:6px}
+main{max-width:1200px;margin:0 auto;padding:16px}
+button{font:inherit;cursor:pointer;border-radius:6px;border:1px solid var(--navy);padding:9px 14px;background:#fff;color:var(--navy);font-weight:bold}
+button.pri{background:var(--navy);color:#fff}button.dng{border-color:var(--red);color:var(--red)}
+button.big{font-size:18px;padding:18px 28px}
+button.sm{padding:5px 9px;font-size:13px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{color:var(--navy);margin:0 0 12px}
+label{display:block;font-size:13px;font-weight:bold;color:var(--navy);margin-bottom:10px}
+input,textarea,select{width:100%;font:inherit;padding:8px;border:1px solid #9fb3c6;border-radius:6px;margin-top:4px;background:#fff}
+input.bad{border-color:var(--red);background:#fff3f3}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.item{border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:10px;background:#fafcfe}
+.item .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.item .amt{font-weight:bold;color:var(--navy);margin-top:6px}
+.err{color:var(--red);font-size:13px;margin:6px 0}
+.hcard{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.modal{position:fixed;inset:0;background:#000a;display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:16px;z-index:10}
+.modal>div{background:#fff;border-radius:10px;padding:16px;max-width:860px;width:100%}
+.pv{overflow:hidden;border:1px solid var(--line);background:#fff}
+.pv>.inner{transform-origin:top left}
+@media(max-width:860px){.split{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}}
+/* quotation document */
+.doc{width:794px;background:#fff;color:#000;padding:44px 48px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.4}
+.doc .c{text-align:center}
+.doc h1{margin:0;color:var(--navy);font-size:30px;letter-spacing:.5px}
+.doc .tag{color:var(--navy);margin:4px 0 22px;font-size:15px}
+.doc h2.t{color:var(--navy);font-size:20px;margin:0 0 20px;text-align:center}
+.doc h3{color:var(--navy);font-size:17px;margin:20px 0 8px}
+.doc .info{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin-bottom:10px}
+.doc .info b{color:var(--navy);display:inline-block;min-width:80px}
+.doc .ul{display:inline-block;border-bottom:1px solid #444;min-width:150px;height:14px;vertical-align:bottom}
+.doc table{width:100%;border-collapse:collapse}
+.doc th{background:var(--navy);color:#fff;text-align:left;padding:10px;border:1px solid var(--navy)}
+.doc td{padding:10px;border:1px solid var(--line)}
+.doc tr:nth-child(even) td{background:var(--light)}
+.doc .r{text-align:right}.doc .m{text-align:center}
+.doc .gt{display:flex;justify-content:space-between;background:var(--light);border:2px solid var(--navy);padding:12px 14px;margin-top:14px;color:var(--navy);font-weight:bold;font-size:20px}
+.doc .terms{white-space:pre-wrap}
+.doc img.logo{max-height:70px;max-width:200px;margin-bottom:6px}
+</style>
+</head>
+<body>
+<header class="top"><h1 id="brand">NOOR TECH<small>Quotation Generator</small></h1>
+<nav><button data-go="home">Home</button><button data-go="history">History</button><button data-go="settings">Settings</button></nav></header>
+<main id="app"></main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
