@@ -181,3 +181,11 @@ document.addEventListener('input', (e) => {
 });
 window.addEventListener('resize', () => { const p = $('#prev'); if (p) fitPreview(p); const m = $('.modal'); if (m) fitPreview(m); });
 home();
+if ('serviceWorker' in navigator && import.meta.env.PROD) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js').then(() => {
+      // warm the cache so PDF/PNG export also works offline
+      setTimeout(() => { import('html2canvas'); import('jspdf'); }, 3000);
+    }).catch(() => {});
+  });
+}

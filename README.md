@@ -30,3 +30,12 @@ Data (history, settings, logo) is saved in the browser's localStorage on the dev
 - History is per device and per browser. Clearing browser data erases it.
 - Long quotations are split into A4 pages for the PDF; a table row can occasionally be cut at a page break.
 - Re-downloading an old quotation uses your current company settings.
+
+## Install as an app (PWA)
+After deploying to Vercel (must be the https link):
+- **Android (Chrome):** open the site, tap the menu (⋮) → **Install app** / **Add to Home screen**.
+- **iPhone (Safari only):** tap **Share** → **Add to Home Screen**.
+- **Computer (Chrome/Edge):** click the install icon in the address bar.
+It then opens full-screen with its own icon and works offline after the first visit.
+To release an update, push to GitHub; installed copies refresh on the next open while online (you may need to close and reopen the app once).
+If you change cached behaviour in `public/sw.js`, bump `CACHE` (e.g. `noor-quotes-v2`).
